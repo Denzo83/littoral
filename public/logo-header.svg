@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 -70 180 200">
+  <!-- Littoral AI Logo - Header Version (no text) -->
+  <!-- Drone Body -->
+  <path d="M15,-55 L15,-25 L-35,-25 L-35,25 L15,25 L15,40 L50,40 L50,25 L65,25 L65,-25 L50,-25 L50,-55 Z" fill="#FFFFFF"/>
+  <!-- Sensor -->
+  <circle cx="32" cy="8" r="14" fill="#7EB5C9"/>
+  <!-- Chevron Lines -->
+  <path d="M-55,38 L32,78 L95,48" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-55,56 L32,96 L95,66" stroke="#7EB5C9" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-55,74 L32,114 L95,84" stroke="#D4C5A9" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

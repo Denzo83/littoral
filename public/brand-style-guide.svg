@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Squada+One&amp;display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+    </style>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="1600" fill="#FFFFFF"/>
+  
+  <!-- Header -->
+  <rect width="1200" height="120" fill="#1E2D3D"/>
+  <text x="80" y="75" font-family="Squada One, sans-serif" font-size="36" fill="#FFFFFF" letter-spacing="3">LITTORAL AI</text>
+  <text x="80" y="100" font-family="Inter, sans-serif" font-size="14" fill="#7EB5C9" letter-spacing="2">BRAND STYLE GUIDE</text>
+  
+  <!-- Logo Section -->
+  <text x="80" y="170" font-family="Squada One, sans-serif" font-size="18" fill="#1E2D3D" letter-spacing="2">LOGO</text>
+  <line x1="80" y1="180" x2="1120" y2="180" stroke="#E2E8ED" stroke-width="1"/>
+  
+  <!-- Primary Logo -->
+  <rect x="80" y="200" width="240" height="200" rx="8" fill="#FFFFFF" stroke="#E2E8ED" stroke-width="1"/>
+  <g transform="translate(190, 290)">
+    <g transform="scale(0.6)">
+      <path d="M15,-55 L15,-25 L-35,-25 L-35,25 L15,25 L15,40 L50,40 L50,25 L65,25 L65,-25 L50,-25 L50,-55 Z" fill="#1E2D3D"/>
+      <circle cx="32" cy="8" r="14" fill="#7EB5C9"/>
+      <path d="M-55,38 L32,78 L95,48" stroke="#1E2D3D" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,56 L32,96 L95,66" stroke="#5B8FA6" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,74 L32,114 L95,84" stroke="#D4C5A9" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="200" y="420" font-family="Inter, sans-serif" font-size="11" fill="#5A6B7A" text-anchor="middle">Primary (Light BG)</text>
+  
+  <!-- Light Logo on Dark -->
+  <rect x="340" y="200" width="240" height="200" rx="8" fill="#1E2D3D"/>
+  <g transform="translate(450, 290)">
+    <g transform="scale(0.6)">
+      <path d="M15,-55 L15,-25 L-35,-25 L-35,25 L15,25 L15,40 L50,40 L50,25 L65,25 L65,-25 L50,-25 L50,-55 Z" fill="#FFFFFF"/>
+      <circle cx="32" cy="8" r="14" fill="#7EB5C9"/>
+      <path d="M-55,38 L32,78 L95,48" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,56 L32,96 L95,66" stroke="#7EB5C9" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,74 L32,114 L95,84" stroke="#D4C5A9" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="460" y="420" font-family="Inter, sans-serif" font-size="11" fill="#5A6B7A" text-anchor="middle">Inverted (Dark BG)</text>
+  
+  <!-- Monochrome -->
+  <rect x="600" y="200" width="240" height="200" rx="8" fill="#FFFFFF" stroke="#E2E8ED" stroke-width="1"/>
+  <g transform="translate(710, 290)">
+    <g transform="scale(0.6)">
+      <path d="M15,-55 L15,-25 L-35,-25 L-35,25 L15,25 L15,40 L50,40 L50,25 L65,25 L65,-25 L50,-25 L50,-55 Z" fill="#1E2D3D"/>
+      <circle cx="32" cy="8" r="14" fill="none" stroke="#1E2D3D" stroke-width="4"/>
+      <path d="M-55,38 L32,78 L95,48" stroke="#1E2D3D" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,56 L32,96 L95,66" stroke="#1E2D3D" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+      <path d="M-55,74 L32,114 L95,84" stroke="#1E2D3D" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="720" y="420" font-family="Inter, sans-serif" font-size="11" fill="#5A6B7A" text-anchor="middle">Monochrome</text>
+  
+  <!-- Logo with Wordmark -->
+  <rect x="860" y="200" width="260" height="200" rx="8" fill="#FFFFFF" stroke="#E2E8ED" stroke-width="1"/>
+  <g transform="translate(920, 290)">
+    <g transform="scale(0.4)">
+      <path d="M15,-55 L15,-25 L-35,-25 L-35,25 L15,25 L15,40 L50,40 L50,25 L65,25 L65,-25 L50,-25 L50,-55 Z" fill="#1E2D3D"/>
+      <circle cx="32" cy="8" r="14" fill="#7EB5C9"/>
+      <path d="M-55,38 L32,78 L95,48" stroke="#1E2D3D" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,56 L32,96 L95,66" stroke="#5B8FA6" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,74 L32,114 L95,84" stroke="#D4C5A9" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="1000" y="285" font-family="Squada One, sans-serif" font-size="20" fill="#1E2D3D" letter-spacing="1">LITTORAL</text>
+  <text x="1000" y="310" font-family="Squada One, sans-serif" font-size="20" fill="#7EB5C9" letter-spacing="1">AI</text>
+  <text x="990" y="420" font-family="Inter, sans-serif" font-size="11" fill="#5A6B7A" text-anchor="middle">Logo + Wordmark</text>
+  
+  
+  <!-- Color Palette Section -->
+  <text x="80" y="480" font-family="Squada One, sans-serif" font-size="18" fill="#1E2D3D" letter-spacing="2">COLOR PALETTE</text>
+  <line x1="80" y1="490" x2="1120" y2="490" stroke="#E2E8ED" stroke-width="1"/>
+  
+  <!-- Primary Colors -->
+  <text x="80" y="530" font-family="Inter, sans-serif" font-size="12" fill="#5A6B7A" font-weight="600">PRIMARY COLORS</text>
+  
+  <rect x="80" y="550" width="180" height="120" rx="8" fill="#1E2D3D"/>
+  <text x="170" y="700" font-family="Inter, sans-serif" font-size="13" fill="#1E2D3D" text-anchor="middle" font-weight="600">Drone</text>
+  <text x="170" y="718" font-family="Inter, sans-serif" font-size="11" fill="#5A6B7A" text-anchor="middle">#1E2D3D</text>
+  <text x="170" y="735" font-family="Inter, sans-serif" font-size="10" fill="#5A6B7A" text-anchor="middle">RGB: 30, 45, 61</text>
+  
+  <rect x="280" y="550" width="180" height="120" rx="8" fill="#7EB5C9"/>
+  <text x="370" y="700" font-family="Inter, sans-serif" font-size="13" fill="#1E2D3D" text-anchor="middle" font-weight="600">Sensor</text>
+  <text x="370" y="718" font-family="Inter, sans-serif" font-size="11" fill="#5A6B7A" text-anchor="middle">#7EB5C9</text>
+  <text x="370" y="735" font-family="Inter, sans-serif" font-size="10" fill="#5A6B7A" text-anchor="middle">RGB: 126, 181, 201</text>
+  
+  <rect x="480" y="550" width="180" height="120" rx="8" fill="#5B8FA6"/>
+  <text x="570" y="700" font-family="Inter, sans-serif" font-size="13" fill="#1E2D3D" text-anchor="middle" font-weight="600">Mid</text>
+  <text x="570" y="718" font-family="Inter, sans-serif" font-size="11" fill="#5A6B7A" text-anchor="middle">#5B8FA6</text>
+  <text x="570" y="735" font-family="Inter, sans-serif" font-size="10" fill="#5A6B7A" text-anchor="middle">RGB: 91, 143, 166</text>
+  
+  <rect x="680" y="550" width="180" height="120" rx="8" fill="#D4C5A9"/>
+  <text x="770" y="700" font-family="Inter, sans-serif" font-size="13" fill="#1E2D3D" text-anchor="middle" font-weight="600">Sand</text>
+  <text x="770" y="718" font-family="Inter, sans-serif" font-size="11" fill="#5A6B7A" text-anchor="middle">#D4C5A9</text>
+  <text x="770" y="735" font-family="Inter, sans-serif" font-size="10" fill="#5A6B7A" text-anchor="middle">RGB: 212, 197, 169</text>
+  
+  <!-- UI Colors -->
+  <text x="80" y="790" font-family="Inter, sans-serif" font-size="12" fill="#5A6B7A" font-weight="600">UI COLORS</text>
+  
+  <rect x="80" y="810" width="120" height="60" rx="6" fill="#FAFAFA" stroke="#E2E8ED" stroke-width="1"/>
+  <text x="140" y="890" font-family="Inter, sans-serif" font-size="10" fill="#5A6B7A" text-anchor="middle">Background</text>
+  <text x="140" y="905" font-family="Inter, sans-serif" font-size="9" fill="#8A9AA8" text-anchor="middle">#FAFAFA</text>
+  
+  <rect x="220" y="810" width="120" height="60" rx="6" fill="#F0F4F6" stroke="#E2E8ED" stroke-width="1"/>
+  <text x="280" y="890" font-family="Inter, sans-serif" font-size="10" fill="#5A6B7A" text-anchor="middle">Background Alt</text>
+  <text x="280" y="905" font-family="Inter, sans-serif" font-size="9" fill="#8A9AA8" text-anchor="middle">#F0F4F6</text>
+  
+  <rect x="360" y="810" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#E2E8ED" stroke-width="1"/>
+  <text x="420" y="890" font-family="Inter, sans-serif" font-size="10" fill="#5A6B7A" text-anchor="middle">Surface</text>
+  <text x="420" y="905" font-family="Inter, sans-serif" font-size="9" fill="#8A9AA8" text-anchor="middle">#FFFFFF</text>
+  
+  <rect x="500" y="810" width="120" height="60" rx="6" fill="#E2E8ED"/>
+  <text x="560" y="890" font-family="Inter, sans-serif" font-size="10" fill="#5A6B7A" text-anchor="middle">Border</text>
+  <text x="560" y="905" font-family="Inter, sans-serif" font-size="9" fill="#8A9AA8" text-anchor="middle">#E2E8ED</text>
+  
+  
+  <!-- Typography Section -->
+  <text x="80" y="960" font-family="Squada One, sans-serif" font-size="18" fill="#1E2D3D" letter-spacing="2">TYPOGRAPHY</text>
+  <line x1="80" y1="970" x2="1120" y2="970" stroke="#E2E8ED" stroke-width="1"/>
+  
+  <!-- Headings -->
+  <text x="80" y="1010" font-family="Inter, sans-serif" font-size="12" fill="#5A6B7A" font-weight="600">HEADINGS — SQUADA ONE</text>
+  
+  <text x="80" y="1060" font-family="Squada One, sans-serif" font-size="48" fill="#1E2D3D">COASTAL MONITORING</text>
+  <text x="80" y="1110" font-family="Squada One, sans-serif" font-size="36" fill="#1E2D3D">Survey-Grade Precision</text>
+  <text x="80" y="1150" font-family="Squada One, sans-serif" font-size="24" fill="#1E2D3D">AI-Powered Analysis</text>
+  <text x="80" y="1180" font-family="Squada One, sans-serif" font-size="18" fill="#1E2D3D">Automated Reporting</text>
+  
+  <!-- Body Text -->
+  <text x="600" y="1010" font-family="Inter, sans-serif" font-size="12" fill="#5A6B7A" font-weight="600">BODY — INTER</text>
+  
+  <text x="600" y="1050" font-family="Inter, sans-serif" font-size="18" fill="#1E2D3D">Large Body Text (18px)</text>
+  <text x="600" y="1085" font-family="Inter, sans-serif" font-size="16" fill="#1E2D3D">Regular Body Text (16px)</text>
+  <text x="600" y="1115" font-family="Inter, sans-serif" font-size="14" fill="#1E2D3D">Small Body Text (14px)</text>
+  <text x="600" y="1145" font-family="Inter, sans-serif" font-size="12" fill="#5A6B7A">Caption / Muted (12px)</text>
+  
+  <text x="600" y="1185" font-family="Inter, sans-serif" font-size="14" fill="#1E2D3D" font-weight="400">Regular 400</text>
+  <text x="720" y="1185" font-family="Inter, sans-serif" font-size="14" fill="#1E2D3D" font-weight="500">Medium 500</text>
+  <text x="840" y="1185" font-family="Inter, sans-serif" font-size="14" fill="#1E2D3D" font-weight="600">Semibold 600</text>
+  <text x="980" y="1185" font-family="Inter, sans-serif" font-size="14" fill="#1E2D3D" font-weight="700">Bold 700</text>
+  
+  
+  <!-- Logo Clear Space -->
+  <text x="80" y="1250" font-family="Squada One, sans-serif" font-size="18" fill="#1E2D3D" letter-spacing="2">LOGO USAGE</text>
+  <line x1="80" y1="1260" x2="1120" y2="1260" stroke="#E2E8ED" stroke-width="1"/>
+  
+  <text x="80" y="1300" font-family="Inter, sans-serif" font-size="12" fill="#5A6B7A" font-weight="600">CLEAR SPACE</text>
+  <text x="80" y="1320" font-family="Inter, sans-serif" font-size="11" fill="#5A6B7A">Maintain minimum clear space equal to the sensor circle diameter around all sides.</text>
+  
+  <!-- Clear space diagram -->
+  <rect x="80" y="1340" width="200" height="180" rx="8" fill="#F0F4F6"/>
+  <rect x="110" y="1370" width="140" height="120" fill="none" stroke="#7EB5C9" stroke-width="1" stroke-dasharray="4,4"/>
+  <g transform="translate(180, 1430)">
+    <g transform="scale(0.35)">
+      <path d="M15,-55 L15,-25 L-35,-25 L-35,25 L15,25 L15,40 L50,40 L50,25 L65,25 L65,-25 L50,-25 L50,-55 Z" fill="#1E2D3D"/>
+      <circle cx="32" cy="8" r="14" fill="#7EB5C9"/>
+      <path d="M-55,38 L32,78 L95,48" stroke="#1E2D3D" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,56 L32,96 L95,66" stroke="#5B8FA6" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,74 L32,114 L95,84" stroke="#D4C5A9" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  
+  <text x="320" y="1300" font-family="Inter, sans-serif" font-size="12" fill="#5A6B7A" font-weight="600">MINIMUM SIZE</text>
+  <text x="320" y="1320" font-family="Inter, sans-serif" font-size="11" fill="#5A6B7A">Digital: 32px height | Print: 12mm height</text>
+  
+  <!-- Min size examples -->
+  <rect x="320" y="1340" width="80" height="80" rx="6" fill="#F0F4F6"/>
+  <g transform="translate(360, 1380)">
+    <g transform="scale(0.2)">
+      <path d="M15,-55 L15,-25 L-35,-25 L-35,25 L15,25 L15,40 L50,40 L50,25 L65,25 L65,-25 L50,-25 L50,-55 Z" fill="#1E2D3D"/>
+      <circle cx="32" cy="8" r="14" fill="#7EB5C9"/>
+      <path d="M-55,38 L32,78 L95,48" stroke="#1E2D3D" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,56 L32,96 L95,66" stroke="#5B8FA6" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,74 L32,114 L95,84" stroke="#D4C5A9" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="360" y="1440" font-family="Inter, sans-serif" font-size="9" fill="#5A6B7A" text-anchor="middle">32px</text>
+  
+  <rect x="420" y="1355" width="50" height="50" rx="4" fill="#F0F4F6"/>
+  <g transform="translate(445, 1380)">
+    <g transform="scale(0.13)">
+      <path d="M15,-55 L15,-25 L-35,-25 L-35,25 L15,25 L15,40 L50,40 L50,25 L65,25 L65,-25 L50,-25 L50,-55 Z" fill="#1E2D3D"/>
+      <circle cx="32" cy="8" r="14" fill="#7EB5C9"/>
+      <path d="M-55,38 L32,78 L95,48" stroke="#1E2D3D" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,56 L32,96 L95,66" stroke="#5B8FA6" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-55,74 L32,114 L95,84" stroke="#D4C5A9" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="445" y="1440" font-family="Inter, sans-serif" font-size="9" fill="#5A6B7A" text-anchor="middle">Favicon</text>
+  
+  
+  <!-- Don'ts -->
+  <text x="550" y="1300" font-family="Inter, sans-serif" font-size="12" fill="#C75D5D" font-weight="600">DON'T</text>
+  
+  <rect x="550" y="1320" width="100" height="80" rx="6" fill="#FEF2F2"/>
+  <text x="600" y="1360" font-family="Inter, sans-serif" font-size="9" fill="#C75D5D" text-anchor="middle">Stretch or</text>
+  <text x="600" y="1375" font-family="Inter, sans-serif" font-size="9" fill="#C75D5D" text-anchor="middle">distort</text>
+  
+  <rect x="670" y="1320" width="100" height="80" rx="6" fill="#FEF2F2"/>
+  <text x="720" y="1360" font-family="Inter, sans-serif" font-size="9" fill="#C75D5D" text-anchor="middle">Change</text>
+  <text x="720" y="1375" font-family="Inter, sans-serif" font-size="9" fill="#C75D5D" text-anchor="middle">colors</text>
+  
+  <rect x="790" y="1320" width="100" height="80" rx="6" fill="#FEF2F2"/>
+  <text x="840" y="1360" font-family="Inter, sans-serif" font-size="9" fill="#C75D5D" text-anchor="middle">Add effects</text>
+  <text x="840" y="1375" font-family="Inter, sans-serif" font-size="9" fill="#C75D5D" text-anchor="middle">or shadows</text>
+  
+  <rect x="910" y="1320" width="100" height="80" rx="6" fill="#FEF2F2"/>
+  <text x="960" y="1360" font-family="Inter, sans-serif" font-size="9" fill="#C75D5D" text-anchor="middle">Low contrast</text>
+  <text x="960" y="1375" font-family="Inter, sans-serif" font-size="9" fill="#C75D5D" text-anchor="middle">backgrounds</text>
+  
+  
+  <!-- Footer -->
+  <rect y="1520" width="1200" height="80" fill="#1E2D3D"/>
+  <text x="80" y="1565" font-family="Inter, sans-serif" font-size="12" fill="#FFFFFF">© 2025 Littoral AI. All rights reserved.</text>
+  <text x="1120" y="1565" font-family="Inter, sans-serif" font-size="12" fill="#7EB5C9" text-anchor="end">littoral.ai</text>
+  
+</svg>

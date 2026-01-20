@@ -1,0 +1,237 @@
+/* Littoral AI - Brand CSS Variables */
+/* Colorway A: Ocean to Sand */
+
+:root {
+  /* Primary Brand Colors */
+  --color-drone: #1E2D3D;
+  --color-sensor: #7EB5C9;
+  --color-mid: #5B8FA6;
+  --color-sand: #D4C5A9;
+  
+  /* UI Colors */
+  --color-background: #FAFAFA;
+  --color-background-alt: #F0F4F6;
+  --color-surface: #FFFFFF;
+  --color-text: #1E2D3D;
+  --color-text-muted: #5A6B7A;
+  --color-text-light: #8A9AA8;
+  --color-border: #E2E8ED;
+  
+  /* Semantic Colors */
+  --color-success: #48A9A6;
+  --color-warning: #D4A574;
+  --color-error: #C75D5D;
+  
+  /* Color Variants with Opacity */
+  --color-sensor-10: rgba(126, 181, 201, 0.1);
+  --color-sensor-20: rgba(126, 181, 201, 0.2);
+  --color-sensor-30: rgba(126, 181, 201, 0.3);
+  --color-sand-40: rgba(212, 197, 169, 0.4);
+  --color-drone-90: rgba(30, 45, 61, 0.9);
+  
+  /* Typography */
+  --font-heading: 'Squada One', cursive;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Font Sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+  
+  /* Line Heights */
+  --leading-tight: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  
+  /* Spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-10: 2.5rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+  --spacing-24: 6rem;
+  
+  /* Border Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 200ms ease;
+  --transition-slow: 300ms ease;
+  
+  /* Z-Index Scale */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+}
+
+/* Dark Mode Variables (optional) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #0F1419;
+    --color-background-alt: #1A2633;
+    --color-surface: #1E2D3D;
+    --color-text: #FFFFFF;
+    --color-text-muted: #A0B0C0;
+    --color-text-light: #6A7A8A;
+    --color-border: #2A3A4A;
+  }
+}
+
+/* Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--leading-tight);
+  color: var(--color-drone);
+  margin: 0;
+}
+
+/* Utility Classes */
+.text-drone { color: var(--color-drone); }
+.text-sensor { color: var(--color-sensor); }
+.text-mid { color: var(--color-mid); }
+.text-sand { color: var(--color-sand); }
+.text-muted { color: var(--color-text-muted); }
+
+.bg-drone { background-color: var(--color-drone); }
+.bg-sensor { background-color: var(--color-sensor); }
+.bg-mid { background-color: var(--color-mid); }
+.bg-sand { background-color: var(--color-sand); }
+
+/* Button Styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-3) var(--spacing-6);
+  font-family: var(--font-body);
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--text-sm);
+  line-height: 1;
+  border-radius: var(--radius-lg);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.btn-primary {
+  background-color: var(--color-sensor);
+  color: var(--color-drone);
+}
+
+.btn-primary:hover {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-drone);
+  border: 2px solid var(--color-drone);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-drone);
+  color: white;
+}
+
+/* Card Styles */
+.card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-2xl);
+  padding: var(--spacing-8);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+/* Section Styles */
+.section {
+  padding: var(--spacing-20) 0;
+}
+
+.section-title {
+  font-size: var(--text-4xl);
+  margin-bottom: var(--spacing-4);
+}
+
+.section-subtitle {
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+}
+
+/* Container */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-4);
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding: 0 var(--spacing-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding: 0 var(--spacing-8);
+  }
+}

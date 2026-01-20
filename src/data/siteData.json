@@ -1,0 +1,354 @@
+{
+  "brand": {
+    "name": "Littoral AI",
+    "tagline": "Autonomous Coastal Monitoring",
+    "description": "AI-powered drone surveys tracking coastal erosion with centimeter precision",
+    "founded": "2025",
+    "location": "Newcastle, NSW, Australia"
+  },
+
+  "assets": {
+    "logos": {
+      "header": "/littoral/public/logo-header.svg",
+      "primary": "/littoral/public/logo.svg",
+      "light": "/littoral/public/logo-light.svg",
+      "mono": "/littoral/public/logo-mono.svg",
+      "favicon": "/littoral/public/logo-full.svg"
+    },
+    "images": {
+      "hero": "/public/hero-coastal.jpg",
+      "drone": "/public/drone-flight.jpg",
+      "dashboard": "/public/dashboard-preview.jpg",
+      "ogImage": "/public/og-image.jpg"
+    },
+    "team": {
+      "kyle": "littoral/public/team/kyle-denzin.png",
+      "sarah": "/public/team/sarah-chen.png",
+      "marcus": "/public/team/marcus-williams.png",
+      "emily": "/public/team/emily-thompson.png",
+      "david": "/public/team/david-kumar.png",
+      "jessica": "/public/team/jessica-martinez.png",
+      "michael": "/public/team/michael-oconnor.png",
+      "rachel": "/public/team/rachel-nguyen.png"
+    }
+  },
+
+  "colors": {
+    "primary": {
+      "drone": "#1E2D3D",
+      "sensor": "#7EB5C9",
+      "mid": "#5B8FA6",
+      "sand": "#D4C5A9"
+    },
+    "ui": {
+      "background": "#FAFAFA",
+      "backgroundAlt": "#F0F4F6",
+      "surface": "#FFFFFF",
+      "text": "#1E2D3D",
+      "textMuted": "#5A6B7A",
+      "border": "#E2E8ED"
+    }
+  },
+
+  "navigation": {
+    "links": [
+      { "label": "Solutions", "path": "/solutions" },
+      { "label": "Technology", "path": "/technology" },
+      { "label": "Pricing", "path": "/pricing" },
+      { "label": "About", "path": "/about" },
+      { "label": "Contact", "path": "/contact" }
+    ],
+    "cta": { "label": "Book a Demo", "path": "/contact" }
+  },
+
+  "hero": {
+    "headline": "Track Coastal Change",
+    "headlineAccent": "Before It's Too Late",
+    "subheadline": "AI-powered drone surveys delivering centimeter-accurate erosion monitoring for councils, engineers, and researchers.",
+    "primaryCta": { "label": "Get Started", "path": "/contact" },
+    "secondaryCta": { "label": "See How It Works", "path": "/technology" },
+    "stats": [
+      { "value": "±2cm", "label": "Accuracy" },
+      { "value": "10x", "label": "Faster" },
+      { "value": "90%", "label": "Cost Savings" }
+    ]
+  },
+
+  "solutions": [
+    {
+      "id": "councils",
+      "title": "Local Councils",
+      "description": "Monitor public beaches and infrastructure with automated quarterly surveys. Receive instant alerts when erosion exceeds thresholds, enabling proactive community protection.",
+      "icon": "building",
+      "features": [
+        "Automated survey scheduling",
+        "Erosion threshold alerts",
+        "Public reporting dashboards",
+        "Historical trend analysis",
+        "Council meeting-ready reports",
+        "Multi-beach comparison"
+      ]
+    },
+    {
+      "id": "engineers",
+      "title": "Coastal Engineers",
+      "description": "Access high-resolution point cloud data and volumetric analysis for seawall design, beach nourishment projects, and environmental impact assessments.",
+      "icon": "compass",
+      "features": [
+        "LiDAR point cloud export",
+        "Volumetric change detection",
+        "Cross-section analysis",
+        "CAD/GIS integration",
+        "Design validation data",
+        "As-built verification"
+      ]
+    },
+    {
+      "id": "researchers",
+      "title": "Researchers",
+      "description": "Build long-term datasets with consistent, repeatable survey methodology. Compare sites across regions and correlate erosion with climate data.",
+      "icon": "microscope",
+      "features": [
+        "Multi-site comparison",
+        "Climate data integration",
+        "API access for analysis",
+        "Academic licensing",
+        "Raw data access",
+        "Publication-ready outputs"
+      ]
+    },
+    {
+      "id": "developers",
+      "title": "Property Developers",
+      "description": "Assess coastal risk before acquisition with detailed erosion projections and regulatory compliance reports for due diligence.",
+      "icon": "home",
+      "features": [
+        "Risk assessment reports",
+        "Erosion projections",
+        "Regulatory compliance",
+        "Insurance documentation",
+        "Development feasibility",
+        "Site monitoring"
+      ]
+    }
+  ],
+
+  "technology": {
+    "process": [
+      {
+        "step": 1,
+        "title": "Autonomous Flight",
+        "description": "Our drones execute pre-programmed survey patterns with RTK-GPS positioning, capturing overlapping imagery and LiDAR returns across the target coastline."
+      },
+      {
+        "step": 2,
+        "title": "Data Processing",
+        "description": "Raw sensor data is processed using photogrammetry and point cloud algorithms to generate dense 3D terrain models accurate to ±2cm."
+      },
+      {
+        "step": 3,
+        "title": "AI Analysis",
+        "description": "Machine learning models compare current surveys against historical baselines, automatically detecting and quantifying erosion patterns."
+      },
+      {
+        "step": 4,
+        "title": "Actionable Reports",
+        "description": "Receive clear visualizations, volumetric calculations, and trend projections delivered to your dashboard within 48 hours of survey completion."
+      }
+    ],
+    "specs": [
+      { "value": "±2cm", "label": "Vertical Accuracy" },
+      { "value": "±1cm", "label": "Horizontal Accuracy" },
+      { "value": "5km", "label": "Coverage Per Flight" },
+      { "value": "61MP", "label": "Photogrammetry" },
+      { "value": "48hrs", "label": "Processing Time" },
+      { "value": "300pts/m²", "label": "Point Density" }
+    ]
+  },
+
+  "features": [
+    { "title": "Survey-Grade Precision", "description": "RTK-GPS and LiDAR fusion delivers centimeter-accurate terrain models.", "icon": "target" },
+    { "title": "Automated Monitoring", "description": "Schedule recurring surveys and receive automatic erosion alerts.", "icon": "clock" },
+    { "title": "Historical Comparison", "description": "Track changes with side-by-side visualizations and volumetric analysis.", "icon": "layers" },
+    { "title": "Instant Reporting", "description": "Generate professional PDF reports for stakeholders and regulators.", "icon": "fileText" },
+    { "title": "Data Export", "description": "Export point clouds, DEMs, and orthomosaics in standard formats.", "icon": "download" },
+    { "title": "Secure Platform", "description": "Your survey data is encrypted and accessible only to your team.", "icon": "shield" }
+  ],
+
+  "pricing": {
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$990",
+        "period": "per survey",
+        "description": "Perfect for one-off assessments or annual monitoring",
+        "features": [
+          "Single site survey",
+          "Up to 2km coastline",
+          "3D terrain model",
+          "PDF summary report",
+          "30-day data retention"
+        ],
+        "cta": "Get Started",
+        "popular": false
+      },
+      {
+        "name": "Professional",
+        "price": "$2,490",
+        "period": "per quarter",
+        "description": "Ongoing monitoring with trend analysis",
+        "features": [
+          "Quarterly surveys",
+          "Up to 5km coastline",
+          "Change detection analysis",
+          "Dashboard access",
+          "Point cloud export",
+          "12-month data retention"
+        ],
+        "cta": "Contact Sales",
+        "popular": true
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "period": "",
+        "description": "Multi-site programs with dedicated support",
+        "features": [
+          "Unlimited surveys",
+          "Multiple sites",
+          "API access",
+          "Custom integrations",
+          "Dedicated account manager",
+          "Unlimited data retention"
+        ],
+        "cta": "Contact Sales",
+        "popular": false
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long does a typical survey take?",
+        "answer": "A survey covering 2-5km of coastline typically takes 2-4 hours of flight time. You'll receive processed results within 48 hours."
+      },
+      {
+        "question": "What format is the data delivered in?",
+        "answer": "We deliver LAS/LAZ point clouds, GeoTIFF DEMs, orthomosaic images, and PDF reports. Custom exports are available for Enterprise plans."
+      },
+      {
+        "question": "Can I upgrade my plan later?",
+        "answer": "Yes, you can upgrade at any time. We'll prorate any remaining balance from your current plan."
+      },
+      {
+        "question": "Do you offer academic discounts?",
+        "answer": "Yes, we offer special pricing for universities and research institutions. Contact us for details."
+      }
+    ]
+  },
+
+  "about": {
+    "story": "Littoral AI was founded in Newcastle, Australia—a region where coastal erosion threatens homes, infrastructure, and iconic beaches like Stockton. We've seen firsthand how communities struggle to understand and respond to erosion without reliable data.",
+    "mission": "To give coastal communities the data they need to understand, predict, and respond to erosion before it becomes a crisis.",
+    "values": [
+      { "title": "Accuracy", "description": "We never compromise on data quality. Every measurement meets survey-grade standards." },
+      { "title": "Accessibility", "description": "Professional coastal monitoring shouldn't require a massive budget. We make it affordable." },
+      { "title": "Action", "description": "Data is only valuable if it leads to better decisions. We deliver actionable insights, not just numbers." }
+    ]
+  },
+
+  "team": [
+    {
+      "id": "kyle",
+      "name": "Kyle Denzin",
+      "role": "Founder & CEO",
+      "bio": "Surveying professional with expertise in LiDAR data processing and AI-driven spatial analysis. Leads company vision and strategy.",
+      "image": "/littoral/public/team/kyle-denzin.png",
+      "initials": "KD"
+    },
+    {
+      "id": "sarah",
+      "name": "Sarah Chen",
+      "role": "Chief Financial Officer",
+      "bio": "Former investment banker with 15 years experience in infrastructure and climate tech financing. Oversees financial operations and investor relations.",
+      "image": "/public/team/sarah-chen.svg",
+      "initials": "SC"
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Williams",
+      "role": "Chief Technology Officer",
+      "bio": "PhD in Computer Vision from UNSW. Previously led machine learning teams at Nearmap. Drives our AI and data processing capabilities.",
+      "image": "/public/team/marcus-williams.svg",
+      "initials": "MW"
+    },
+    {
+      "id": "emily",
+      "name": "Emily Thompson",
+      "role": "Head of Operations",
+      "bio": "Background in logistics and drone operations. Ensures seamless survey delivery and client success across all engagements.",
+      "image": "/public/team/emily-thompson.svg",
+      "initials": "ET"
+    },
+    {
+      "id": "david",
+      "name": "David Kumar",
+      "role": "Head of Legal & Compliance",
+      "bio": "Aviation law specialist with CASA regulatory experience. Manages compliance, contracts, and risk management.",
+      "image": "/public/team/david-kumar.svg",
+      "initials": "DK"
+    },
+    {
+      "id": "jessica",
+      "name": "Jessica Martinez",
+      "role": "Head of Business Development",
+      "bio": "Former council sustainability officer. Builds relationships with government clients and drives partnership growth.",
+      "image": "/public/team/jessica-martinez.svg",
+      "initials": "JM"
+    },
+    {
+      "id": "michael",
+      "name": "Michael O'Connor",
+      "role": "Lead Surveyor",
+      "bio": "Licensed surveyor with 10+ years coastal experience. Ensures all deliverables meet professional survey standards.",
+      "image": "/public/team/michael-oconnor.svg",
+      "initials": "MO"
+    },
+    {
+      "id": "rachel",
+      "name": "Rachel Nguyen",
+      "role": "Head of Administration",
+      "bio": "Operations management expert. Coordinates team logistics, HR, and ensures smooth day-to-day business operations.",
+      "image": "/public/team/rachel-nguyen.svg",
+      "initials": "RN"
+    }
+  ],
+
+  "contact": {
+    "email": "hello@littoral.ai",
+    "phone": "+61 4XX XXX XXX",
+    "address": "Newcastle, NSW, Australia",
+    "formFields": [
+      { "name": "name", "label": "Name", "type": "text", "required": true },
+      { "name": "email", "label": "Email", "type": "email", "required": true },
+      { "name": "organization", "label": "Organization", "type": "text", "required": false },
+      { "name": "message", "label": "Message", "type": "textarea", "required": true }
+    ]
+  },
+
+  "footer": {
+    "copyright": "© 2025 Littoral AI. All rights reserved.",
+    "links": [
+      { "label": "Privacy Policy", "path": "/privacy" },
+      { "label": "Terms of Service", "path": "/terms" }
+    ],
+    "social": [
+      { "platform": "linkedin", "url": "https://linkedin.com/company/littoral-ai" },
+      { "platform": "twitter", "url": "https://twitter.com/littoral_ai" }
+    ]
+  },
+
+  "seo": {
+    "title": "Littoral AI | Autonomous Coastal Erosion Monitoring",
+    "description": "AI-powered drone surveys tracking coastal erosion with centimeter precision. Professional monitoring for councils, engineers, and researchers.",
+    "keywords": ["coastal erosion", "drone survey", "LiDAR", "beach monitoring", "coastal engineering", "erosion detection"]
+  }
+}
